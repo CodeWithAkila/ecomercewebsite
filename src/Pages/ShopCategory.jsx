@@ -28,7 +28,7 @@ const ShopCategory = (props) => {
     <div className='shopcategory-products'>
       {all_product.map((item,i)=>{
               if (item.category === props.category)
-                 return <Item
+                 return <Item 
                  key={i} 
                  id={item.id} 
                  name={item.name}
